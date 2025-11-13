@@ -14,11 +14,11 @@ const Onboarding = ({ onComplete }: OnboardingProps) => {
         </div>
         
         <h1 className="text-4xl font-bold text-foreground mb-4">
-          Kuis Belajar
+          Learn Arithmetic and Logic
         </h1>
         
         <p className="text-xl text-muted-foreground mb-12">
-          Selamat datang! Aplikasi pembelajaran interaktif dengan berbagai jenis kuis yang menyenangkan untuk anak-anak.
+          Selamat datang! Aplikasi pembelajaran interaktif untuk belajar aritmatika dan logika dengan berbagai jenis kuis yang menyenangkan.
         </p>
         
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
@@ -35,7 +35,7 @@ const Onboarding = ({ onComplete }: OnboardingProps) => {
               <Volume2 className="w-8 h-8 text-white" />
             </div>
             <h3 className="font-bold text-foreground mb-2">Audio Interaktif</h3>
-            <p className="text-muted-foreground">Dengarkan cara membaca yang benar</p>
+            <p className="text-muted-foreground">Dengarkan cara pembacaan soal dan penjelasan yang benar</p>
           </div>
           
           <div className="bg-gradient-to-br from-success/10 to-accent/10 rounded-2xl p-6">
