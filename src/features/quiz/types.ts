@@ -31,5 +31,5 @@ export interface QuizDefinition {
 /**
  * Type for special quizzes that don't generate questions
  */
-export type SpecialQuizType = 'mengenal_suku_kata';
+export type SpecialQuizType = never;
 

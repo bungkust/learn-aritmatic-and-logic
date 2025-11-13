@@ -24,7 +24,7 @@ const InstallInstructions = ({ onBack }: InstallInstructionsProps) => {
           </h1>
 
           <p className="text-xl text-muted-foreground mb-8">
-            Ikuti langkah-langkah berikut untuk menginstall Kuis Belajar sebagai PWA
+            Ikuti langkah-langkah berikut untuk menginstall Learn Arithmetic and Logic sebagai PWA
           </p>
 
           {/* Desktop Instructions */}
@@ -47,7 +47,7 @@ const InstallInstructions = ({ onBack }: InstallInstructionsProps) => {
                 <div className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold text-sm">2</div>
                 <div>
                   <p className="font-semibold">Alternative:</p>
-                  <p className="text-sm text-muted-foreground">Menu → Install "Kuis Belajar"</p>
+                  <p className="text-sm text-muted-foreground">Menu → Install "Learn Arithmetic and Logic"</p>
                 </div>
               </div>
             </div>

@@ -1,7 +1,7 @@
 {
-  "name": "Kuis Belajar Membaca",
-  "short_name": "KuisBelajar",
-  "description": "Aplikasi pembelajaran interaktif dengan 900+ soal untuk anak-anak belajar membaca dalam bahasa Indonesia",
+  "name": "Learn Arithmetic and Logic",
+  "short_name": "Learn Math",
+  "description": "Aplikasi pembelajaran interaktif untuk belajar aritmatika dan logika dengan berbagai jenis kuis yang menyenangkan",
   "version": "1.5.9",
   "start_url": "/",
   "display": "standalone",
