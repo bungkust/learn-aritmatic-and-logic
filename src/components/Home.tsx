@@ -92,7 +92,7 @@ const Home = ({ onStartQuiz, onOpenInstall }: HomeProps) => {
 
             <h1 className="text-5xl font-bold mb-4">
               <span className="bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent">
-                Learn Arithmetic and Logic
+                Kuis Belajar
               </span>
             </h1>
 
@@ -129,7 +129,7 @@ const Home = ({ onStartQuiz, onOpenInstall }: HomeProps) => {
 
 💻 Desktop:
 • Chrome/Edge: Klik ikon install di address bar
-• Atau: Menu → Install "Learn Arithmetic and Logic"
+• Atau: Menu → Install "Kuis Belajar"
 
 📱 Android:
 • Chrome: Menu (⋮) → "Install app"

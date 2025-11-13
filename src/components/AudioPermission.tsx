@@ -47,14 +47,14 @@ const AudioPermission = ({ onGrantPermission }: AudioPermissionProps) => {
         </h1>
         
         <p className="text-lg text-muted-foreground mb-8">
-          Aplikasi ini menggunakan suara untuk membantu belajar aritmatika dan logika. Klik tombol di bawah untuk mengaktifkan audio.
+          Aplikasi ini menggunakan suara untuk membantu belajar membaca. Klik tombol di bawah untuk mengaktifkan audio.
         </p>
         
         <div className="bg-muted rounded-2xl p-6 mb-8 text-left space-y-3">
           <h3 className="font-bold text-foreground mb-3">Mengapa audio diperlukan?</h3>
           <div className="flex items-start gap-3">
             <span className="text-2xl">✅</span>
-            <p className="text-foreground">Mendengar cara pembacaan soal dan penjelasan yang benar</p>
+            <p className="text-foreground">Mendengar cara membaca suku kata yang benar</p>
           </div>
           <div className="flex items-start gap-3">
             <span className="text-2xl">✅</span>

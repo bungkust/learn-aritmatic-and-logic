@@ -40,7 +40,7 @@ const Settings = ({ settings, onUpdateSettings, onResetProgress, onBack }: Setti
   }, [settings.selectedVoice]);
 
   const handleTestVoice = (voiceName: string) => {
-    speak('Halo, ini adalah tes suara untuk aplikasi belajar aritmatika dan logika', voiceName);
+    speak('Halo, ini adalah tes suara untuk anak-anak belajar membaca', voiceName);
   };
 
   const handleVoiceChange = (voiceName: string) => {

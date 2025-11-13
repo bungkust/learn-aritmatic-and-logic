@@ -1,6 +1,6 @@
-# Learn Arithmetic and Logic - Interactive Learning App
+# Kuis Belajar - Interactive Learning App
 
-An engaging and interactive quiz application designed to learn arithmetic and logic through fun and educational quizzes.
+An engaging and interactive quiz application designed for Indonesian children to learn reading skills through fun and educational quizzes.
 
 ## 🎯 Features
 
@@ -130,11 +130,11 @@ Lihat `DESIGN_SYSTEM.md` untuk aturan styling dan state interaksi yang wajib dii
 
 ## 🎓 Educational Value
 
-This app helps users:
-- Learn arithmetic and logic through interactive play
-- Develop problem-solving skills
-- Improve mathematical reasoning
-- Build logical thinking abilities
+This app helps children:
+- Learn Indonesian syllables and letters
+- Develop reading skills through interactive play
+- Improve pronunciation with audio support
+- Build vocabulary with everyday words
 - Track their learning progress
 
 ## 📄 License

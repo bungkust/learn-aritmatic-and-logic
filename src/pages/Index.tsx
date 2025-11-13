@@ -8,6 +8,7 @@ import Results from "@/components/Results";
 import Settings from "@/components/Settings";
 import InstallInstructions from "@/components/InstallInstructions";
 import History from "@/components/History";
+import MengenalSukuKata from "@/components/MengenalSukuKata";
 import { Settings as SettingsType, AppState, SessionHistory, WrongAnswer } from "@/types/quiz";
 import { safeParse, safeSet, safeParseSettings, safeParseSessionHistory, safeParseAppState } from "@/utils/storage";
 import { QuizId, getQuizDefinition } from "@/features/quiz";
@@ -17,7 +18,7 @@ const Index = () => {
   const [screen, setScreen] = useState<ScreenType>('AUDIO_PERMISSION');
   const [audioPermissionGranted, setAudioPermissionGranted] = useState(false);
   const [onboardingSeen, setOnboardingSeen] = useState(false);
-  const [selectedQuizType, setSelectedQuizType] = useState<QuizId>('lengkapi_suku_kata_belakang');
+  const [selectedQuizType, setSelectedQuizType] = useState<QuizId>('suku_kata');
   
   const [settings, setSettings] = useState<SettingsType>({
     questionsPerSession: 10,
@@ -232,6 +233,10 @@ const Index = () => {
           onComplete={handleQuizComplete}
           onBack={handleNavigateQuizSelection}
         />
+      )}
+
+      {screen === 'MENGENAL_SUKU_KATA' && (
+        <MengenalSukuKata onBack={handleNavigateQuizSelection} settings={settings} />
       )}
       
       {screen === 'RESULTS' && (

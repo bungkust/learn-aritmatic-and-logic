@@ -8,6 +8,7 @@ export type ScreenType =
   | 'HOME'
   | 'QUIZ_SELECTION'
   | 'QUIZ'
+  | 'MENGENAL_SUKU_KATA'
   | 'RESULTS'
   | 'SETTINGS'
   | 'HISTORY'
@@ -23,6 +24,7 @@ export function isValidScreenType(value: string): value is ScreenType {
     'HOME',
     'QUIZ_SELECTION',
     'QUIZ',
+    'MENGENAL_SUKU_KATA',
     'RESULTS',
     'SETTINGS',
     'HISTORY',
