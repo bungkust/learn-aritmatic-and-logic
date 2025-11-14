@@ -2,7 +2,7 @@
   "name": "Learn Arithmetic and Logic",
   "short_name": "Learn Math",
   "description": "Aplikasi pembelajaran interaktif untuk belajar aritmatika dan logika dengan berbagai jenis kuis yang menyenangkan",
-  "version": "1.5.9",
+  "version": "1.6.0",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

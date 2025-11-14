@@ -1,0 +1,45 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="url(#bgGradient)"/>
+
+  <!-- Card / tile putih di tengah -->
+  <rect x="106" y="118" width="300" height="276" rx="64" fill="#FFFFFF" opacity="0.96"/>
+
+  <!-- Lingkaran aksen belakang simbol -->
+  <circle cx="202" cy="252" r="72" fill="#DBEAFE"/>
+
+  <!-- Simbol plus (aritmatika) -->
+  <rect x="192" y="204" width="20" height="96" rx="10" fill="#1D4ED8"/>
+  <rect x="154" y="242" width="96" height="20" rx="10" fill="#1D4ED8"/>
+
+  <!-- Grid 3x3 (logika / puzzle) -->
+  <!-- Baris 1 -->
+  <rect x="286" y="196" width="30" height="30" rx="8" fill="#FBBF24"/>
+  <rect x="326" y="196" width="30" height="30" rx="8" fill="#BFDBFE"/>
+  <rect x="366" y="196" width="30" height="30" rx="8" fill="#BFDBFE"/>
+
+  <!-- Baris 2 -->
+  <rect x="286" y="236" width="30" height="30" rx="8" fill="#BFDBFE"/>
+  <rect x="326" y="236" width="30" height="30" rx="8" fill="#2563EB"/>
+  <rect x="366" y="236" width="30" height="30" rx="8" fill="#BFDBFE"/>
+
+  <!-- Baris 3 -->
+  <rect x="286" y="276" width="30" height="30" rx="8" fill="#BFDBFE"/>
+  <rect x="326" y="276" width="30" height="30" rx="8" fill="#BFDBFE"/>
+  <rect x="366" y="276" width="30" height="30" rx="8" fill="#FBBF24"/>
+
+  <!-- Label kecil di bawah (opsional, bisa dihapus) -->
+  <text x="256" y="368" text-anchor="middle"
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="32" fill="#1D4ED8" opacity="0.85">
+    A &amp; L
+  </text>
+</svg>
