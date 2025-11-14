@@ -17,7 +17,7 @@ const Index = () => {
   const [screen, setScreen] = useState<ScreenType>('AUDIO_PERMISSION');
   const [audioPermissionGranted, setAudioPermissionGranted] = useState(false);
   const [onboardingSeen, setOnboardingSeen] = useState(false);
-  const [selectedQuizType, setSelectedQuizType] = useState<QuizId>('lengkapi_suku_kata_belakang');
+  const [selectedQuizType, setSelectedQuizType] = useState<QuizId>('addition');
   
   const [settings, setSettings] = useState<SettingsType>({
     questionsPerSession: 10,

@@ -5,7 +5,7 @@ export const metadata: QuizMetadata = {
   emoji: '➖',
   title: 'Pengurangan',
   description: 'Belajar pengurangan dasar untuk anak usia 6-7 tahun',
-  count: '50 Soal',
+  count: '110 Soal',
   badge: 'Matematika',
   gradient: 'from-red-500 to-pink-600',
   defaultQuestions: 10,

@@ -5,7 +5,7 @@ export const metadata: QuizMetadata = {
   emoji: '🎨',
   title: 'Kelompokkan',
   description: 'Kelompokkan gambar berdasarkan warna atau bentuk untuk anak usia 6-7 tahun',
-  count: '40 Soal',
+  count: '50 Soal',
   badge: 'Logika',
   gradient: 'from-pink-500 to-rose-600',
   defaultQuestions: 10,

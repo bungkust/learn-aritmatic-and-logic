@@ -5,7 +5,7 @@ export const metadata: QuizMetadata = {
   emoji: '⏭️',
   title: 'Urutan Logis',
   description: 'Lanjutkan urutan logis dan kronologis untuk anak usia 6-7 tahun',
-  count: '40 Soal',
+  count: '100 Soal',
   badge: 'Logika',
   gradient: 'from-cyan-500 to-blue-600',
   defaultQuestions: 10,

@@ -5,7 +5,7 @@ export const metadata: QuizMetadata = {
   emoji: '❓',
   title: 'Bilangan Hilang',
   description: 'Temukan bilangan yang hilang dalam operasi untuk anak usia 6-7 tahun',
-  count: '50 Soal',
+  count: '180 Soal',
   badge: 'Matematika',
   gradient: 'from-orange-500 to-amber-600',
   defaultQuestions: 10,

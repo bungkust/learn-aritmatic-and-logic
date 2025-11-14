@@ -1,42 +1,88 @@
 # Learn Arithmetic and Logic - Interactive Learning App
 
-An engaging and interactive quiz application designed to learn arithmetic and logic through fun and educational quizzes.
+An engaging and interactive quiz application designed for children ages 6-7 to learn arithmetic and logic through fun and educational quizzes.
 
 ## 🎯 Features
 
-### 5 Quiz Types
+### 13 Quiz Types
 
-1. **Suku Kata (Syllables)** - 130 Questions
-   - Learn to read syllables like "Ba", "Ka", "Ma"
-   - Complete A-Z consonant + vowel combinations
+#### 📐 Mathematics Quizzes (5 types)
+
+1. **➕ Penjumlahan (Addition)** - 50 Questions
+   - Learn basic addition for ages 6-7
+   - Practice adding numbers 1-10
    - Three difficulty levels: Mudah, Sedang, Sulit
 
-2. **Awal Kata (First Letter)** - 150 Questions
-   - Identify the first letter of words
-   - Visual learning with emoji clues
-   - Common everyday vocabulary
+2. **🔢 Penjumlahan Tiga (Three-Number Addition)** - 40 Questions
+   - Learn to add three numbers together
+   - Practice sequential addition
+   - Suitable for advancing students
 
-3. **Akhir Kata (Last Letter)** - 120 Questions
-   - Guess the last letter of words
-   - Audio pronunciation support
-   - Popular Indonesian words
+3. **➖ Pengurangan (Subtraction)** - 50 Questions
+   - Master basic subtraction skills
+   - Numbers 1-10 subtraction practice
+   - Visual and interactive learning
 
-4. **Tengah Kata (Middle Letter)** - 100 Questions
-   - Find the missing middle letter
-   - Interactive word completion
-   - Engaging visual hints
+4. **🔀 Operasi Campuran (Mixed Operations)** - 40 Questions
+   - Combine addition and subtraction
+   - Learn order of operations
+   - Real-world problem solving
 
-5. **Lengkapi Suku Kata (Complete Syllable)** - 80 Questions
-   - Complete words with correct syllables
-   - Everyday vocabulary practice
-   - Audio pronunciation guide
+5. **❓ Bilangan Hilang (Missing Number)** - 50 Questions
+   - Find the missing number in equations
+   - Develop algebraic thinking
+   - Pattern recognition exercises
+
+#### 🧠 Logic Quizzes (7 types)
+
+6. **🔄 Pola Bentuk (Pattern Recognition)** - 40 Questions
+   - Continue visual patterns with shapes and colors
+   - Develop pattern recognition skills
+   - Color and shape sequencing
+
+7. **📊 Susunan Urutan (Sorting & Ordering)** - 40 Questions
+   - Sort by size, time, or logical order
+   - Arrange items chronologically
+   - Understand sequences and progressions
+
+8. **🎨 Kelompokkan (Grouping)** - 40 Questions
+   - Group items by color or shape
+   - Categorization skills
+   - Visual classification
+
+9. **🔢 Lanjutkan Pola (Number Patterns)** - 40 Questions
+   - Continue number sequences
+   - Recognize numerical patterns
+   - Arithmetic progressions
+
+10. **⏭️ Urutan Logis (Logical Sequences)** - 40 Questions
+    - Complete logical sequences
+    - Time-based orderings
+    - Cause and effect relationships
+
+11. **🔍 Temukan yang Berbeda (Odd One Out)** - 40 Questions
+    - Identify the different item in a group
+    - Classification skills
+    - Critical thinking exercises
+
+12. **🧩 Analogi (Analogies)** - 102 Questions
+    - Understand relationships between concepts
+    - Categorization (animal, fruit, etc.)
+    - Habitat, color, size, and function analogies
+
+#### 📝 Language Quiz (1 type)
+
+13. **✏️ Lengkapi Suku Kata Belakang** - 150 Questions
+    - Complete words with correct syllables
+    - Indonesian language practice
+    - Vocabulary building
 
 ### Key Features
 
 - 🔊 **Text-to-Speech (TTS)** - Hear proper pronunciation for every question
 - ⏱️ **Timer Options** - Choose from no timer, 5s, 10s, 15s, or 20s per question
 - 📊 **Progress Tracking** - Save and view your learning history
-- ⚙️ **Customizable Settings** - Adjust questions per session (5 or 10)
+- ⚙️ **Customizable Settings** - Adjust questions per session (5-20 questions)
 - 🎯 **Smart Memory** - Remember answered questions across sessions
 - ⭐ **Star Rewards** - Get stars based on performance
 - 📈 **Statistics** - Track total sessions, questions, and average scores
@@ -44,10 +90,10 @@ An engaging and interactive quiz application designed to learn arithmetic and lo
 ## 🎨 Design
 
 - Playful, child-friendly interface with bright colors
-- Nunito font for excellent readability
 - Smooth animations and transitions
 - Emoji-based visual learning
 - Responsive design for all devices
+- Gradient color schemes for each quiz type
 
 ### Design System (Quiz)
 
@@ -69,44 +115,30 @@ Detail spesifikasi token (font, warna HSL, gradient, radius, shadow, motion, lay
 
 1. Install dependencies
 
-```
+```bash
 npm install
 ```
 
 2. Run dev server
 
-```
+```bash
 npm run dev
 ```
 
 3. Build
 
-```
+```bash
 npm run build
 ```
 
-### Menambah Jenis Kuis Baru (Acuan "Awal Kata")
+### Adding New Quiz Types
 
-1. Buat generator soal di `src/features/quiz/<jenis>.ts` dan ekspor via `src/features/quiz/index.ts`.
-2. Gunakan komponen desain di halaman kuis:
+1. Create quiz folder in `src/features/quiz/<quizName>/`
+2. Add files: `metadata.ts`, `data.ts`, `generator.ts`, `index.ts`
+3. Register in `src/features/quiz/registry.ts`
+4. Use design components from `src/components/design/`
 
-```
-<QuizLayout topBar={<QuizHeader onBack={onBack} right={<QuizStats showTimer={true} timeRemaining={10} stars={currentStars} />} />}>
-  <QuizProgress current={index+1} total={total} level={level} />
-  <QuizCard>
-    {/* Konten soal + tombol audio */}
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-      {choices.map(c => (
-        <QuizOption key={c} label={c} isSelected={c===selected} isAnswer={c===answer} showFeedback={show} isCorrect={isCorrect} onSelect={() => select(c)} />
-      ))}
-    </div>
-  </QuizCard>
-</QuizLayout>
-```
-
-3. Jika perlu izin audio sebelum mulai, bungkus halaman dengan `PermissionGate`.
-
-Lihat `DESIGN_SYSTEM.md` untuk aturan styling dan state interaksi yang wajib diikuti.
+See `src/features/quiz/_TEMPLATE_EXAMPLE/` for reference implementation.
 
 ## 🛠️ Technology Stack
 
@@ -130,12 +162,33 @@ Lihat `DESIGN_SYSTEM.md` untuk aturan styling dan state interaksi yang wajib dii
 
 ## 🎓 Educational Value
 
-This app helps users:
-- Learn arithmetic and logic through interactive play
-- Develop problem-solving skills
-- Improve mathematical reasoning
-- Build logical thinking abilities
-- Track their learning progress
+This app helps children ages 6-7:
+
+- **Mathematics Skills**
+  - Learn basic arithmetic (addition, subtraction)
+  - Understand number patterns and sequences
+  - Solve mixed operations problems
+  - Develop algebraic thinking with missing numbers
+
+- **Logic Skills**
+  - Recognize patterns and sequences
+  - Understand relationships and analogies
+  - Develop categorization and classification skills
+  - Improve critical thinking and problem-solving
+
+- **Overall Development**
+  - Build confidence through interactive learning
+  - Track learning progress over time
+  - Develop concentration and focus
+  - Improve memory and recall
+
+## 📊 Quiz Statistics
+
+- **Total Questions**: 682+ questions across all quiz types
+- **Mathematics**: 230+ questions
+- **Logic**: 302+ questions
+- **Language**: 150 questions
+- **Difficulty Levels**: Mudah (Easy), Sedang (Medium), Sulit (Hard)
 
 ## 📄 License
 

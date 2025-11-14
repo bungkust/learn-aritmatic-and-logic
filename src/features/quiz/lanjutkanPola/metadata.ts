@@ -5,7 +5,7 @@ export const metadata: QuizMetadata = {
   emoji: '🔢',
   title: 'Lanjutkan Pola',
   description: 'Lanjutkan pola angka untuk anak usia 6-7 tahun',
-  count: '40 Soal',
+  count: '102 Soal',
   badge: 'Logika',
   gradient: 'from-violet-500 to-purple-600',
   defaultQuestions: 10,

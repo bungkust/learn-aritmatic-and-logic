@@ -5,7 +5,7 @@ export const metadata: QuizMetadata = {
   emoji: '📊',
   title: 'Susunan Urutan',
   description: 'Urutkan gambar berdasarkan ukuran, waktu, atau urutan logis untuk anak usia 6-7 tahun',
-  count: '40 Soal',
+  count: '100 Soal',
   badge: 'Logika',
   gradient: 'from-teal-500 to-cyan-600',
   defaultQuestions: 10,

@@ -5,7 +5,7 @@ export const metadata: QuizMetadata = {
   emoji: '🔀',
   title: 'Operasi Campuran',
   description: 'Belajar operasi campuran penjumlahan dan pengurangan untuk anak usia 6-7 tahun',
-  count: '40 Soal',
+  count: '200 Soal',
   badge: 'Matematika',
   gradient: 'from-purple-500 to-indigo-600',
   defaultQuestions: 10,
